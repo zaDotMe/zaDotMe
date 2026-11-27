@@ -1,69 +1,111 @@
-<!-- Header -->
-<!-- <p align="center">
-  <img src="201.png" width="100%"/>
-</p> -->
-
-<!-- Profile Image/GIF -->
-<p align="center">
-  <img src="giphy.gif" width="180" alt="Frieren Dancing" />
-</p>
-
-<h2 align="center"> Junior Software Developer | Student Of SMKN 1 Cirebon</h2>
-
-<p align="center">
-  <i>"Nobody love u like i love u."</i>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Location-Indonesia-blue?style=flat-square&logo=googlemaps&logoColor=white" />
-  <img src="https://img.shields.io/badge/Status-Learning-success?style=flat-square" />
-</p>
-
----
-
-### About Me
-
-Hello! I am a vocational high school student from Indonesia 🇮🇩 who is very interested in software development, web technology exploration, and Linux system configuration.
-
-- 🔭 **Do:** Rest api 4 downloader ready on: <button><a href="https://github.com/z-150/rest4api">click here</a></button>.
-- 🌱 **learning:** Script bot in WhatsApp and Telegram & configuration Ubuntu.
----
-
-### 🪄 MySkills
-
 <div align="center">
 
-| **Frontend** | **Backend** | **Tools & OS** |
-| :--- | :--- | :--- |
-| ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) | ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white) |
-| ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) | ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white) | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) |
-| | ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white) | ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white) |
+<!-- Material 3 Expressive Hero -->
+<a href="https://github.com/zaDotMe">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img src="assets/hero-light.svg" width="100%" alt="zaDotMe — Systems & AI Infrastructure">
+  </picture>
+</a>
 
 </div>
 
 ---
 
-### 📊 Statistik GitHub
+### Architecture & Focus
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/z-150" alt="Zaky's GitHub Stats" />
-  <br>
-  <img src="https://github.com/users/z-150/contributions" alt="Most Used Languages" />
-</p>
+I build low-level native applications, zero-trust runtimes for autonomous AI agents, and resilient developer infrastructure. My work spans from **Rust + Slint** desktop/mobile audio engines to **7-layer secret-isolation boundaries** and **multi-provider LLM routers**.
 
 ---
 
-### Contact Me:
+### Featured Systems
 
-<p align="center">
-  <a href="mailto:ahmadzaky0415@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://linkedin.com/in/username-linkedin-kamu">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://instagram.com/d8xr4">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-</p>
+<div align="center">
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/zaDotMe/riff-Rust">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-riff-dark.svg">
+          <img src="assets/card-riff-light.svg" width="100%" alt="riff-Rust">
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/zaDotMe/agent-trust-boundary">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-trust-dark.svg">
+          <img src="assets/card-trust-light.svg" width="100%" alt="agent-trust-boundary">
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/zaDotMe/hermes-sovereign-overlord">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-hermes-dark.svg">
+          <img src="assets/card-hermes-light.svg" width="100%" alt="hermes-sovereign-overlord">
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/zaDotMe/9router-monitoring">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-9router-dark.svg">
+          <img src="assets/card-9router-light.svg" width="100%" alt="9router-monitoring">
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
+</div>
 
+---
+
+### Core Stack
+
+<div align="center">
+
+![Rust](https://img.shields.io/badge/Rust-0B1324?style=for-the-badge&logo=rust&logoColor=00E5FF)
+![Go](https://img.shields.io/badge/Go-0B1324?style=for-the-badge&logo=go&logoColor=00E5FF)
+![Python](https://img.shields.io/badge/Python-0B1324?style=for-the-badge&logo=python&logoColor=00E5FF)
+![TypeScript](https://img.shields.io/badge/TypeScript-0B1324?style=for-the-badge&logo=typescript&logoColor=00E5FF)
+![Next.js](https://img.shields.io/badge/Next.js-0B1324?style=for-the-badge&logo=nextdotjs&logoColor=00E5FF)
+![Laravel](https://img.shields.io/badge/Laravel-0B1324?style=for-the-badge&logo=laravel&logoColor=00E5FF)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-0B1324?style=for-the-badge&logo=ubuntu&logoColor=00E5FF)
+![Git](https://img.shields.io/badge/Git-0B1324?style=for-the-badge&logo=git&logoColor=00E5FF)
+
+</div>
+
+---
+
+### Activity & Telemetry
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/00B4D8/zaDotMe" alt="zaDotMe Contribution Graph" />
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=zaDotMe&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1324&title_color=00E5FF&text_color=CBD5E1">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaDotMe&layout=compact&hide_border=true&bg_color=F0F9FF&title_color=0284C7&text_color=334155" alt="Top Languages" />
+</picture>
+
+</div>
+
+---
+
+### Connect
+
+<div align="center">
+
+<a href="mailto:ahmadzaky0415@gmail.com">
+  <img src="https://img.shields.io/badge/Email-0284C7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://instagram.com/d8xr4">
+  <img src="https://img.shields.io/badge/Instagram-00B4D8?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+
+</div>

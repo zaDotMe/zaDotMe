@@ -1,0 +1,51 @@
+<svg width="860" height="240" viewBox="0 0 860 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradDark" x1="0" y1="0" x2="860" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070D19"/>
+      <stop offset="100%" stop-color="#0C192C"/>
+    </linearGradient>
+    <linearGradient id="cyanAccent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0.82" cy="0.3" r="0.55">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Base Container (Material 3 Expressive 28px radius) -->
+  <rect width="860" height="240" rx="28" fill="url(#bgGradDark)"/>
+  <rect width="860" height="240" rx="28" fill="url(#glowCyan)"/>
+  <rect x="1" y="1" width="858" height="238" rx="27" stroke="#1E3A5F" stroke-width="1.5"/>
+
+  <!-- Expressive Organic / Geometric Shapes (Right Side) -->
+  <path d="M680 35C725 18 785 45 805 95C825 145 785 205 730 212C675 219 635 170 632 120C629 70 635 52 680 35Z" fill="#0F2942" stroke="#00B4D8" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="678" y="72" width="96" height="96" rx="28" transform="rotate(12 726 120)" fill="url(#cyanAccent)" fill-opacity="0.16" stroke="#00E5FF" stroke-opacity="0.5" stroke-width="1.5"/>
+  <circle cx="726" cy="120" r="24" fill="#00E5FF" fill-opacity="0.9"/>
+  <path d="M717 120L723 126L736 113" stroke="#070D19" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Status Pill -->
+  <rect x="40" y="34" width="212" height="28" rx="14" fill="#0F2942" stroke="#00B4D8" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="58" cy="48" r="4.5" fill="#00E5FF"/>
+  <text x="72" y="52.5" fill="#7DD3FC" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.4">SYSTEMS &amp; AI INFRASTRUCTURE</text>
+
+  <!-- Main Title -->
+  <text x="40" y="106" fill="#F8FAFC" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8">zaDotMe</text>
+  <text x="232" y="106" fill="#38BDF8" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="500">/ Ahmad Zaky</text>
+
+  <!-- Subtitle -->
+  <text x="40" y="142" fill="#94A3B8" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">
+    Building native Rust audio engines, zero-trust AI agent runtimes, and sovereign tooling.
+  </text>
+
+  <!-- Expressive Tonal Pills -->
+  <rect x="40" y="172" width="118" height="32" rx="16" fill="#0E3A53"/>
+  <text x="99" y="192.5" text-anchor="middle" fill="#38BDF8" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Rust &amp; Slint</text>
+
+  <rect x="168" y="172" width="142" height="32" rx="16" fill="#0E3A53"/>
+  <text x="239" y="192.5" text-anchor="middle" fill="#38BDF8" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">AI Security &amp; Go</text>
+
+  <rect x="320" y="172" width="150" height="32" rx="16" fill="#132238" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="395" y="192.5" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">SMKN 1 Cirebon · ID</text>
+</svg>

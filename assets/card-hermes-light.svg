@@ -1,0 +1,20 @@
+<svg width="420" height="168" viewBox="0 0 420 168" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="420" height="168" rx="24" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1.5"/>
+  <rect x="24" y="22" width="44" height="44" rx="14" fill="#E0F2FE"/>
+  <circle cx="46" cy="44" r="9" stroke="#0284C7" stroke-width="2.2"/>
+  <path d="M46 31V35M46 53V57M33 44H37M55 44H59" stroke="#0284C7" stroke-width="2.2" stroke-linecap="round"/>
+
+  <rect x="320" y="26" width="76" height="24" rx="12" fill="#0284C7"/>
+  <text x="358" y="42" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Roboto, sans-serif" font-size="11.5" font-weight="700">PYTHON</text>
+
+  <text x="82" y="42" fill="#0F172A" font-family="Segoe UI, Roboto, sans-serif" font-size="18" font-weight="700">hermes-sovereign</text>
+  <text x="82" y="60" fill="#0284C7" font-family="Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600">Autonomous Agent &amp; Zastrike</text>
+
+  <text x="24" y="96" fill="#334155" font-family="Segoe UI, Roboto, sans-serif" font-size="13">8-layer sovereign AI agent architecture paired</text>
+  <text x="24" y="114" fill="#334155" font-family="Segoe UI, Roboto, sans-serif" font-size="13">with autonomous red-team &amp; bug bounty tooling.</text>
+
+  <rect x="24" y="130" width="110" height="22" rx="11" fill="#BAE6FD"/>
+  <text x="79" y="145" text-anchor="middle" fill="#0369A1" font-family="Segoe UI, Roboto, sans-serif" font-size="11" font-weight="600">8-Layer Runtime</text>
+  <rect x="142" y="130" width="90" height="22" rx="11" fill="#BAE6FD"/>
+  <text x="187" y="145" text-anchor="middle" fill="#0369A1" font-family="Segoe UI, Roboto, sans-serif" font-size="11" font-weight="600">Red Teaming</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg width="420" height="168" viewBox="0 0 420 168" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="420" height="168" rx="24" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1.5"/>
+  <rect x="24" y="22" width="44" height="44" rx="14" fill="#E0F2FE"/>
+  <path d="M42 52V36L56 33V49" stroke="#0284C7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="38" cy="52" r="4" fill="#0284C7"/>
+  <circle cx="52" cy="49" r="4" fill="#0284C7"/>
+
+  <rect x="330" y="26" width="66" height="24" rx="12" fill="#0284C7"/>
+  <text x="363" y="42" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Roboto, sans-serif" font-size="11.5" font-weight="700">RUST</text>
+
+  <text x="82" y="42" fill="#0F172A" font-family="Segoe UI, Roboto, sans-serif" font-size="18" font-weight="700">riff-Rust</text>
+  <text x="82" y="60" fill="#0284C7" font-family="Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600">Native Audio Engine · Slint UI</text>
+
+  <text x="24" y="96" fill="#334155" font-family="Segoe UI, Roboto, sans-serif" font-size="13">YouTube Music, SoundCloud &amp; local audio player</text>
+  <text x="24" y="114" fill="#334155" font-family="Segoe UI, Roboto, sans-serif" font-size="13">with synced word-by-word lyrics. Win / Linux / APK.</text>
+
+  <rect x="24" y="130" width="96" height="22" rx="11" fill="#BAE6FD"/>
+  <text x="72" y="145" text-anchor="middle" fill="#0369A1" font-family="Segoe UI, Roboto, sans-serif" font-size="11" font-weight="600">Cross-Platform</text>
+  <rect x="128" y="130" width="92" height="22" rx="11" fill="#BAE6FD"/>
+  <text x="174" y="145" text-anchor="middle" fill="#0369A1" font-family="Segoe UI, Roboto, sans-serif" font-size="11" font-weight="600">Synced Lyrics</text>
+</svg>
