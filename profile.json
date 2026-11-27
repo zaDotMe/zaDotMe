@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "login": "zaDotMe",
+  "seed": "#00D1FF",
+  "seedFromAvatar": false,
+  "scheme": "vibrant",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "zaDotMe",
+    "subtitle": "Rust audio engines, Go services & AI security. Building Riff and zero-trust tooling.",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Indonesia"
+      },
+      {
+        "icon": "brand:rust",
+        "label": "Rust"
+      },
+      {
+        "icon": "brand:go",
+        "label": "Go"
+      },
+      {
+        "icon": "brand:python",
+        "label": "Python"
+      }
+    ]
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/tagshunter"
+      },
+      {
+        "icon": "brand:instagram",
+        "url": "https://instagram.com/d8xr4"
+      },
+      {
+        "icon": "brand:gmail",
+        "url": "mailto:ahmadzaky0415@gmail.com"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "headphones",
+        "label": "Rewriting Riff in pure Rust + Slint for Desktop and Google TV"
+      },
+      {
+        "icon": "shield",
+        "label": "Building zero-trust agent runtimes and secret-isolation guards"
+      },
+      {
+        "icon": "terminal",
+        "label": "Engineering Go proxy pools, scrapers & multi-provider routers"
+      },
+      {
+        "icon": "school",
+        "label": "Software engineering student at SMKN 1 Cirebon, Indonesia"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Systems & Core",
+        "items": [
+          { "icon": "brand:rust", "label": "Rust" },
+          { "icon": "brand:go", "label": "Go" },
+          { "icon": "brand:python", "label": "Python" },
+          { "icon": "brand:typescript", "label": "TypeScript" },
+          { "icon": "brand:javascript", "label": "JavaScript" },
+          { "icon": "brand:php", "label": "PHP" }
+        ]
+      },
+      {
+        "title": "Web & Apps",
+        "items": [
+          { "icon": "brand:nextdotjs", "label": "Next.js" },
+          { "icon": "brand:react", "label": "React" },
+          { "icon": "brand:laravel", "label": "Laravel" },
+          { "icon": "brand:nodedotjs", "label": "Node.js" }
+        ]
+      },
+      {
+        "title": "Infrastructure & Ops",
+        "items": [
+          { "icon": "brand:linux", "label": "Linux" },
+          { "icon": "brand:ubuntu", "label": "Ubuntu" },
+          { "icon": "brand:docker", "label": "Docker" },
+          { "icon": "brand:sqlite", "label": "SQLite" },
+          { "icon": "brand:git", "label": "Git" },
+          { "icon": "brand:githubactions", "label": "GitHub Actions" }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "riff-Rust",
+      "env-guard",
+      "9router-monitoring",
+      "telegram-emojipedia-collection",
+      "rest4api",
+      "kti-s"
+    ],
+    "overrides": {
+      "riff-Rust": {
+        "icon": "headphones",
+        "shape": "cookie",
+        "text": "Native Rust + Slint audio player with synced lyrics for YT Music, SoundCloud & local audio."
+      },
+      "env-guard": {
+        "icon": "shield",
+        "shape": "clover",
+        "text": "Keep LLM secrets out of agent context with reference-not-reveal guards and audit trails."
+      },
+      "9router-monitoring": {
+        "icon": "monitoring",
+        "shape": "sunny",
+        "text": "Multi-provider AI coding router across 40+ backends with auto-fallback and token saving."
+      },
+      "telegram-emojipedia-collection": {
+        "icon": "emoji_symbols",
+        "shape": "flower",
+        "text": "1,898+ Telegram animated emojis, WebP and Lottie vectors with a CDN-ready JSON index."
+      },
+      "rest4api": {
+        "icon": "bolt",
+        "shape": "cookie",
+        "text": "NestJS media & CDN extractor API for YouTube, TikTok, Instagram, Spotify & 1000+ sites."
+      },
+      "kti-s": {
+        "icon": "school",
+        "shape": "clover",
+        "text": "Agentic academic research framework with Socratic review and automated docx generation."
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "headphones",
+        "label": "Explore Riff-Rust",
+        "url": "https://github.com/zaDotMe/riff-Rust",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "https://github.com/zaDotMe?tab=repositories",
+        "style": "tonal"
+      }
+    ]
+  }
+}

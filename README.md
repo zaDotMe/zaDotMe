@@ -1,111 +1,29 @@
 <div align="center">
 
-<!-- Material 3 Expressive Hero -->
-<a href="https://github.com/zaDotMe">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img src="assets/hero-light.svg" width="100%" alt="zaDotMe — Systems & AI Infrastructure">
-  </picture>
-</a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m zaDotMe"></picture>
 
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="24.086%" alt=""></picture><a href="https://t.me/tagshunter"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="18.122%" alt="telegram"></picture></a><a href="https://instagram.com/d8xr4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="18.836%" alt="instagram"></picture></a><a href="mailto:ahmadzaky0415@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-3-dark.svg"><img src="assets/social-3-light.svg" width="14.866%" alt="gmail"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="24.086%" alt=""></picture>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
-### Architecture & Focus
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-I build low-level native applications, zero-trust runtimes for autonomous AI agents, and resilient developer infrastructure. My work spans from **Rust + Slint** desktop/mobile audio engines to **7-layer secret-isolation boundaries** and **multi-provider LLM routers**.
+<a href="https://github.com/zaDotMe/riff-Rust"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-riff-rust-dark.svg"><img src="assets/project-riff-rust-light.svg" width="49%" alt="riff-Rust"></picture></a>&nbsp;<a href="https://github.com/zaDotMe/env-guard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-env-guard-dark.svg"><img src="assets/project-env-guard-light.svg" width="49%" alt="env-guard"></picture></a>
 
----
+<a href="https://github.com/zaDotMe/9router-monitoring"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-9router-monitoring-dark.svg"><img src="assets/project-9router-monitoring-light.svg" width="49%" alt="9router-monitoring"></picture></a>&nbsp;<a href="https://github.com/zaDotMe/telegram-emojipedia-collection"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-telegram-emojipedia-collection-dark.svg"><img src="assets/project-telegram-emojipedia-collection-light.svg" width="49%" alt="telegram-emojipedia-collection"></picture></a>
 
-### Featured Systems
+<a href="https://github.com/zaDotMe/rest4api"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-rest4api-dark.svg"><img src="assets/project-rest4api-light.svg" width="49%" alt="rest4api"></picture></a>&nbsp;<a href="https://github.com/zaDotMe/kti-s"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-kti-s-dark.svg"><img src="assets/project-kti-s-light.svg" width="49%" alt="kti-s"></picture></a>
 
-<div align="center">
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/zaDotMe/riff-Rust">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-riff-dark.svg">
-          <img src="assets/card-riff-light.svg" width="100%" alt="riff-Rust">
-        </picture>
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/zaDotMe/agent-trust-boundary">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-trust-dark.svg">
-          <img src="assets/card-trust-light.svg" width="100%" alt="agent-trust-boundary">
-        </picture>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/zaDotMe/hermes-sovereign-overlord">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-hermes-dark.svg">
-          <img src="assets/card-hermes-light.svg" width="100%" alt="hermes-sovereign-overlord">
-        </picture>
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/zaDotMe/9router-monitoring">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-9router-dark.svg">
-          <img src="assets/card-9router-light.svg" width="100%" alt="9router-monitoring">
-        </picture>
-      </a>
-    </td>
-  </tr>
-</table>
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
 
-### Core Stack
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
 
-<div align="center">
+<a href="https://github.com/zaDotMe/riff-Rust"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="Explore Riff-Rust"></picture></a>&nbsp;&nbsp;<a href="https://github.com/zaDotMe?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="All repositories"></picture></a>
 
-![Rust](https://img.shields.io/badge/Rust-0B1324?style=for-the-badge&logo=rust&logoColor=00E5FF)
-![Go](https://img.shields.io/badge/Go-0B1324?style=for-the-badge&logo=go&logoColor=00E5FF)
-![Python](https://img.shields.io/badge/Python-0B1324?style=for-the-badge&logo=python&logoColor=00E5FF)
-![TypeScript](https://img.shields.io/badge/TypeScript-0B1324?style=for-the-badge&logo=typescript&logoColor=00E5FF)
-![Next.js](https://img.shields.io/badge/Next.js-0B1324?style=for-the-badge&logo=nextdotjs&logoColor=00E5FF)
-![Laravel](https://img.shields.io/badge/Laravel-0B1324?style=for-the-badge&logo=laravel&logoColor=00E5FF)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-0B1324?style=for-the-badge&logo=ubuntu&logoColor=00E5FF)
-![Git](https://img.shields.io/badge/Git-0B1324?style=for-the-badge&logo=git&logoColor=00E5FF)
+<img src="https://cdn.jsdelivr.net/gh/zaDotMe/telegram-emojipedia-collection@main/animated-emojis/Objects/Laptop.webp" width="18" height="18" alt="" />&nbsp;&nbsp;<sub>Cirebon, ID · Rust, Go &amp; Zero-Trust AI Systems</sub>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/zaDotMe/telegram-emojipedia-collection@main/animated-emojis/Symbols/Blue%20Heart.webp" width="18" height="18" alt="" />
 
-</div>
-
----
-
-### Activity & Telemetry
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/00B4D8/zaDotMe" alt="zaDotMe Contribution Graph" />
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=zaDotMe&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1324&title_color=00E5FF&text_color=CBD5E1">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaDotMe&layout=compact&hide_border=true&bg_color=F0F9FF&title_color=0284C7&text_color=334155" alt="Top Languages" />
-</picture>
-
-</div>
-
----
-
-### Connect
-
-<div align="center">
-
-<a href="mailto:ahmadzaky0415@gmail.com">
-  <img src="https://img.shields.io/badge/Email-0284C7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="https://instagram.com/d8xr4">
-  <img src="https://img.shields.io/badge/Instagram-00B4D8?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-</a>
+<a href="https://metawka.github.io/expressive-profile/?from=zaDotMe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
 </div>

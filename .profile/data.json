@@ -1,0 +1,383 @@
+{
+ "key": "244db2d7",
+ "stars": 8,
+ "contributions": 1350,
+ "repos": 18,
+ "followers": 4,
+ "languages": [
+  [
+   "Python",
+   12007026
+  ],
+  [
+   "JavaScript",
+   7135126
+  ],
+  [
+   "Go",
+   2132146
+  ],
+  [
+   "TypeScript",
+   722891
+  ],
+  [
+   "HTML",
+   480879
+  ],
+  [
+   "TeX",
+   445741
+  ],
+  [
+   "PHP",
+   210705
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 18,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 16,
+    "day": 12,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 12,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 27,
+    "today": true
+   },
+   null
+  ]
+ ],
+ "streak": {
+  "current": 2,
+  "longest": 82
+ },
+ "pins": [
+  {
+   "name": "kti-s",
+   "url": "https://github.com/zaDotMe/kti-s",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "zaDotMe",
+   "url": "https://github.com/zaDotMe/zaDotMe",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "riff-Rust",
+   "url": "https://github.com/zaDotMe/riff-Rust",
+   "text": "Native Rust + Slint rewrite of Riff: YouTube Music, SoundCloud and local audio player with synced word-by-word lyrics. Windows and Linux builds, Android APK in progress.",
+   "fork": true,
+   "stars": 1,
+   "language": "Rust",
+   "topics": [
+    "linux",
+    "lyrics",
+    "music-player",
+    "rust",
+    "slint",
+    "soundcloud",
+    "tauri",
+    "windows",
+    "youtube-music"
+   ]
+  },
+  {
+   "name": "telegram-emojipedia-collection",
+   "url": "https://github.com/zaDotMe/telegram-emojipedia-collection",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "kti-s",
+   "url": "https://github.com/zaDotMe/kti-s",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "riff-Rust",
+   "url": "https://github.com/zaDotMe/riff-Rust",
+   "text": "Native Rust + Slint rewrite of Riff: YouTube Music, SoundCloud and local audio player with synced word-by-word lyrics. Windows and Linux builds, Android APK in progress.",
+   "fork": true,
+   "stars": 1,
+   "language": "Rust",
+   "topics": [
+    "linux",
+    "lyrics",
+    "music-player",
+    "rust",
+    "slint",
+    "soundcloud",
+    "tauri",
+    "windows",
+    "youtube-music"
+   ]
+  },
+  {
+   "name": "env-guard",
+   "url": "https://github.com/zaDotMe/env-guard",
+   "text": "env-guard — Keep LLM secrets (API keys/tokens) out of agent context. Reference-not-reveal: .env.list + env-scan + secret-run with audit trail. Zero raw key exposure for Claude Code, Codex, Hermes, Cursor.",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "ai-agents",
+    "ai-security",
+    "api-keys",
+    "claude-code",
+    "devsecops",
+    "env",
+    "llm",
+    "prompt-injection",
+    "secrets-management",
+    "security"
+   ]
+  },
+  {
+   "name": "rest4api",
+   "url": "https://github.com/zaDotMe/rest4api",
+   "text": "it's project create with AI",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "fotk",
+   "url": "https://github.com/zaDotMe/fotk",
+   "text": "library for whatsApp",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "test",
+   "url": "https://github.com/zaDotMe/test",
+   "text": "test 4 baileys",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "zaDotMe",
+   "url": "https://github.com/zaDotMe/zaDotMe",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "baileys",
+   "url": "https://github.com/zaDotMe/baileys",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "img-me",
+   "url": "https://github.com/zaDotMe/img-me",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "bot-1",
+   "url": "https://github.com/zaDotMe/bot-1",
+   "text": "Random WhatsApp bot",
+   "fork": true,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "whatsapp-chatgpt",
+   "url": "https://github.com/zaDotMe/whatsapp-chatgpt",
+   "text": "ChatGPT + DALL-E + WhatsApp = AI Assistant :rocket: :robot:",
+   "fork": true,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "bombombini",
+   "url": "https://github.com/zaDotMe/bombombini",
+   "text": "whalkhfd?",
+   "fork": true,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "9router-monitoring",
+   "url": "https://github.com/zaDotMe/9router-monitoring",
+   "text": "Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "telegram-emojipedia-collection",
+   "url": "https://github.com/zaDotMe/telegram-emojipedia-collection",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "free_klode",
+   "url": "https://github.com/zaDotMe/free_klode",
+   "text": "Claude AI. No backend, no server costs, 100% free.",
+   "fork": true,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "teledrive",
+   "url": "https://github.com/zaDotMe/teledrive",
+   "text": "The Google Drive/OneDrive/etc alternative using Telegram API",
+   "fork": true,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "4me",
+   "url": "https://github.com/zaDotMe/4me",
+   "text": "all for me",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "nuclei",
+   "url": "https://github.com/zaDotMe/nuclei",
+   "text": "Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations.",
+   "fork": true,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  }
+ ]
+}
