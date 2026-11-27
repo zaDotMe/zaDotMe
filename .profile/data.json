@@ -1,37 +1,29 @@
 {
- "key": "244db2d7",
+ "key": "4e6db46f",
  "stars": 8,
- "contributions": 1350,
+ "contributions": 1351,
  "repos": 18,
  "followers": 4,
  "languages": [
   [
-   "Python",
-   12007026
-  ],
-  [
    "JavaScript",
-   7135126
-  ],
-  [
-   "Go",
-   2132146
+   6681299
   ],
   [
    "TypeScript",
-   722891
+   107941
   ],
   [
    "HTML",
-   480879
+   90247
   ],
   [
-   "TeX",
-   445741
+   "Python",
+   23726
   ],
   [
-   "PHP",
-   210705
+   "CSS",
+   17663
   ]
  ],
  "days": [
@@ -136,7 +128,7 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 2,
     "day": 27,
     "today": true
    },
