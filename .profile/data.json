@@ -1,6 +1,6 @@
 {
- "key": "6045a3d9",
- "stars": 8,
+ "key": "e290d095",
+ "stars": 13,
  "contributions": 1397,
  "repos": 19,
  "followers": 4,
@@ -145,7 +145,7 @@
    "url": "https://github.com/zaDotMe/kti-s",
    "text": "",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Python",
    "topics": []
   },
@@ -154,7 +154,7 @@
    "url": "https://github.com/zaDotMe/zaDotMe",
    "text": "",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "HTML",
    "topics": []
   },
@@ -182,7 +182,7 @@
    "url": "https://github.com/zaDotMe/telegram-emojipedia-collection",
    "text": "",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "TypeScript",
    "topics": []
   }
@@ -193,8 +193,26 @@
    "url": "https://github.com/zaDotMe/kti-s",
    "text": "",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "zaDotMe",
+   "url": "https://github.com/zaDotMe/zaDotMe",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "OpenWallet",
+   "url": "https://github.com/zaDotMe/OpenWallet",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
    "topics": []
   },
   {
@@ -217,6 +235,33 @@
    ]
   },
   {
+   "name": "bombombini",
+   "url": "https://github.com/zaDotMe/bombombini",
+   "text": "whalkhfd?",
+   "fork": true,
+   "stars": 1,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "9router-monitoring",
+   "url": "https://github.com/zaDotMe/9router-monitoring",
+   "text": "Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.",
+   "fork": true,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "telegram-emojipedia-collection",
+   "url": "https://github.com/zaDotMe/telegram-emojipedia-collection",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
    "name": "env-guard",
    "url": "https://github.com/zaDotMe/env-guard",
    "text": "env-guard — Keep LLM secrets (API keys/tokens) out of agent context. Reference-not-reveal: .env.list + env-scan + secret-run with audit trail. Zero raw key exposure for Claude Code, Codex, Hermes, Cursor.",
@@ -235,6 +280,33 @@
     "secrets-management",
     "security"
    ]
+  },
+  {
+   "name": "free_klode",
+   "url": "https://github.com/zaDotMe/free_klode",
+   "text": "Claude AI. No backend, no server costs, 100% free.",
+   "fork": true,
+   "stars": 1,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "teledrive",
+   "url": "https://github.com/zaDotMe/teledrive",
+   "text": "The Google Drive/OneDrive/etc alternative using Telegram API",
+   "fork": true,
+   "stars": 1,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "4me",
+   "url": "https://github.com/zaDotMe/4me",
+   "text": "all for me",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
   },
   {
    "name": "rest4api",
@@ -261,15 +333,6 @@
    "fork": false,
    "stars": 1,
    "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "zaDotMe",
-   "url": "https://github.com/zaDotMe/zaDotMe",
-   "text": "",
-   "fork": false,
-   "stars": 1,
-   "language": "HTML",
    "topics": []
   },
   {
@@ -306,69 +369,6 @@
    "fork": true,
    "stars": 1,
    "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "OpenWallet",
-   "url": "https://github.com/zaDotMe/OpenWallet",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Rust",
-   "topics": []
-  },
-  {
-   "name": "bombombini",
-   "url": "https://github.com/zaDotMe/bombombini",
-   "text": "whalkhfd?",
-   "fork": true,
-   "stars": 0,
-   "language": "Go",
-   "topics": []
-  },
-  {
-   "name": "9router-monitoring",
-   "url": "https://github.com/zaDotMe/9router-monitoring",
-   "text": "Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.",
-   "fork": true,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "telegram-emojipedia-collection",
-   "url": "https://github.com/zaDotMe/telegram-emojipedia-collection",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "free_klode",
-   "url": "https://github.com/zaDotMe/free_klode",
-   "text": "Claude AI. No backend, no server costs, 100% free.",
-   "fork": true,
-   "stars": 0,
-   "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "teledrive",
-   "url": "https://github.com/zaDotMe/teledrive",
-   "text": "The Google Drive/OneDrive/etc alternative using Telegram API",
-   "fork": true,
-   "stars": 0,
-   "language": "CSS",
-   "topics": []
-  },
-  {
-   "name": "4me",
-   "url": "https://github.com/zaDotMe/4me",
-   "text": "all for me",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
    "topics": []
   },
   {
